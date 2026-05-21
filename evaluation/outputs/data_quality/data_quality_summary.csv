@@ -1,0 +1,17 @@
+﻿Metric,Value
+Raw Istanbul Rows,10874
+Raw Ankara Rows,4137
+Raw Izmir Rows,3684
+Total Raw Rows,18695
+Final Working Set,16478
+Removed Price Below 400K,1005
+Removed Price/m2 Below 6000,57
+Removed NA/Zero,0
+Removed Percentile Outliers,516
+Removed Net_m2 > 1000,0
+Removed Building Type (Bina),83
+Removed Shared Deed,417
+Removed Net/Gross Inconsistency,139
+IQR Outliers,381
+Potential Duplicates,2544
+Rounded Price Listings,7956

@@ -1,0 +1,8 @@
+﻿Pattern,Count,Explanation
+Large m2 low price,11,Potential land/commercial/misclassified listings
+Small room high price,554,Potential luxury studio/residence or noisy listing
+Unrealistic m2/room (<8),2,Possible wrong room or m2 value
+Unrealistic m2/room (>80),45,Possible wrong room or m2 value
+Net/Gross ratio below 0.5,128,Potential area inconsistency
+Potential duplicate listings,2544,Same price + m2 + city + district; not automatically removed without URL-level verification
+Rounded price listings,7956,"Common in real estate listings; informative, not automatically removed"
